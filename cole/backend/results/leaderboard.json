@@ -14554,5 +14554,132 @@
       }
     ],
     "model_url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct"
+  },
+  {
+    "model_name": "IAG-Qwen3-Coder-Next",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 95.25
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 92.3597678916828
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 14.5,
+          "f1": 54.122745099327034
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 92.69662921348315
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 51.64179104477612
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 53.333333333333336
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 59.10484365419988
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 74.38360500079126
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 61.0
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 89.6103896103896
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 76.25
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 11.71875,
+          "f1": 45.74990532633976
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 86.95652173913044
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 73.33686721441823
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 75.15648607813512
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 78.3625730994152
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 91.4742810854597
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 76.625
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 66.22503057480637
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 50.0
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 73.86322950232724
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 53.6144578313253
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 64.1317365269461
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 41.364947132329384
+        }
+      }
+    ]
   }
 ]
