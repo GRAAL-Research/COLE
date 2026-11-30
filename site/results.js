@@ -80,7 +80,7 @@
   }
   function filters() {
     var fams = {}; D.models.forEach(function (m) { fams[m.family] = (fams[m.family] || 0) + 1; });
-    fillSelect("f-fam", Object.keys(fams).sort().map(function (f) { return [f, (f === "unknown" ? t("unknownFam") : f) + " (" + fams[f] + ")"]; }), t("any"), S.fam);
+    fillSelect("f-fam", Object.keys(fams).sort(C.collator.compare).map(function (f) { return [f, (f === "unknown" ? t("unknownFam") : f) + " (" + fams[f] + ")"]; }), t("any"), S.fam);
     fillSelect("f-type", [["api", t("tAPI")], ["open", t("tOpen")], ["ref", t("tRef")]], t("any"), S.type);
     fillSelect("f-size", [["lt3", t("s1")], ["3to10", t("s2")], ["10to35", t("s3")], ["gt35", t("s4")], ["unknown", t("sUnknown")]], t("any"), S.size);
     $("q").value = S.q; $("dec").checked = S.dec === 2;

@@ -15192,5 +15192,984 @@
       }
     ],
     "model_url": "https://huggingface.co/ibm-granite/granite-4.1-30b"
+  },
+  {
+    "model_name": "claude-haiku-4-5-20251001",
+    "model_url": "https://huggingface.co/claude-haiku-4-5-20251001",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 96.32
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 96.42166344294004
+        }
+      },
+      {
+        "fquad": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 64.17910447761194
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 93.82022471910112
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 60.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 66.80972818311875
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.46763728438044
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 68.25
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 76.25
+        }
+      },
+      {
+        "piaf": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 89.22495274102079
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 81.3543599257885
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 87.28685516943665
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 92.98245614035088
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 80.375
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 69.95515695067265
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 45.83333333333333
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 81.34622269960616
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 57.59705488621151
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.32041012495994875
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 69.76047904191617
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "claude-opus-4-1-20250805",
+    "model_url": "https://huggingface.co/claude-opus-4-1-20250805",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.055
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.74468085106383
+        }
+      },
+      {
+        "fquad": {
+          "f1": 2.7777777777777777,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 63.28358208955224
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.62921348314609
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 66.66666666666666
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 71.93950541590026
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 76.06108561481247
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 72.95
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 79.0
+        }
+      },
+      {
+        "piaf": {
+          "f1": 10.416666666666668,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 89.98109640831758
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 82.53379273787436
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 95.38096265918412
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 99.41520467836256
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 83.375
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 76.86506318793315
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 50.0
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 92.76763336913712
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 85.04016064257029
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 78.44311377245509
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "claude-sonnet-4-5-20250929",
+    "model_url": "https://huggingface.co/claude-sonnet-4-5-20250929",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.00999999999999
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.93810444874275
+        }
+      },
+      {
+        "fquad": {
+          "f1": 2.7777777777777777,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 64.77611940298507
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 95.50561797752808
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 70.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 71.32638463110567
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.74932742522552
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 75.64999999999999
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 79.45
+        }
+      },
+      {
+        "piaf": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 88.09073724007561
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 83.34216803604558
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 93.39520828836608
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 97.66081871345028
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 85.25
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 78.98491642886262
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 58.333333333333336
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 93.69853204439671
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 74.16331994645248
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 80.15968063872255
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "z-ai/glm-4.5",
+    "model_url": "https://huggingface.co/z-ai/glm-4.5",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 94.67
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.84139264990328
+        }
+      },
+      {
+        "fquad": {
+          "f1": 36.00467623675688,
+          "exact_match": 9.5
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 60.59701492537314
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.06741573033707
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 56.666666666666664
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 64.45943184140609
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 74.25225510365564
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 65.2
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 77.92207792207793
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 75.0
+        }
+      },
+      {
+        "piaf": {
+          "f1": 24.728050290818587,
+          "exact_match": 8.072916666666666
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 87.14555765595463
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 80.57248873575405
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 82.99158212821067
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 87.71929824561403
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 80.75
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 79.65756216877293
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 48.61111111111111
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 77.73003938417472
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 55.48862115127176
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 3.8769625120153797
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 66.86626746506987
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "gpt-5.1-2025-11-13",
+    "model_url": "https://huggingface.co/gpt-5.1-2025-11-13",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 95.775
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 96.61508704061896
+        }
+      },
+      {
+        "fquad": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 55.223880597014926
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 92.13483146067416
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 66.66666666666666
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 69.30308604128346
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.69235638550403
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 73.75
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 96.1038961038961
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 76.8
+        }
+      },
+      {
+        "piaf": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 89.413988657845
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 83.50119268486615
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 90.09281243254912
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 95.906432748538
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 80.875
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 85.32409294741133
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 54.166666666666664
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 73.29036877909058
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 54.283801874163316
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 70.17964071856288
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "openai/gpt-oss-20b",
+    "model_url": "https://huggingface.co/openai/gpt-oss-20b",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 49.95
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 50.38684719535783
+        }
+      },
+      {
+        "fquad": {
+          "f1": 16.05368284514282,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 25.37313432835821
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 52.24719101123596
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 30.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 33.88514203964847
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 21.04763411932268
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 34.0
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 38.96103896103896
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 46.949999999999996
+        }
+      },
+      {
+        "piaf": {
+          "f1": 12.763326282593752,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 51.98487712665406
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 53.45878611184733
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 6.647960284912584
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 8.771929824561402
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 15.5
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 37.89237668161435
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 25.0
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 51.16362334407447
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 49.56492637215529
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 31.297405189620758
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "grok-4-fast-reasoning",
+    "model_url": "https://huggingface.co/grok-4-fast-reasoning",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 96.755
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.93810444874275
+        }
+      },
+      {
+        "fquad": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 38.2089552238806
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 95.50561797752808
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 56.666666666666664
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 57.4698548947476
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.55467637284382
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 60.0
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 76.2
+        }
+      },
+      {
+        "piaf": {
+          "f1": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 90.17013232514176
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 82.70606944076332
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 83.14267213468595
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 89.47368421052632
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 86.5
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 81.32898491642887
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 45.83333333333333
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 92.4453992123165
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 87.34939759036145
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 59.2814371257485
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "moonshotai/kimi-k2-0905",
+    "model_url": "https://huggingface.co/moonshotai/kimi-k2-0905",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 95.395
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 93.81044487427465
+        }
+      },
+      {
+        "fquad": {
+          "f1": 5.745348027070773,
+          "exact_match": 2.25
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 61.49253731343284
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 95.50561797752808
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 56.666666666666664
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 63.37625178826896
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 67.05
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 90.90909090909092
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 77.05
+        }
+      },
+      {
+        "piaf": {
+          "f1": 2.51580314769653,
+          "exact_match": 78.125
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 86.57844990548205
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 79.44606413994168
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 82.81890783509604
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 85.38011695906432
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 82.0
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 75.31593966571545
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 55.55555555555556
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 78.58933046902972
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 57.96519410977242
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 2.371034924703621
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 68.12375249500998
+        }
+      }
+    ]
   }
 ]
