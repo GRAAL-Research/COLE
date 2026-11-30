@@ -139,7 +139,7 @@
 
   /* 2. Above chance */
   function gauge() {
-    var host = $("x2"), slug = S.gauge || FOCUS || "claude-opus-4"; if (!D.bySlug[slug]) slug = "claude-opus-4"; S.gauge = slug;
+    var host = $("x2"), slug = S.gauge || FOCUS || D.best; if (!D.bySlug[slug]) slug = D.best; S.gauge = slug;
     var m = D.bySlug[slug], items = [];
     D.cats.forEach(function (c) { c.tasks.forEach(function (k) { var v = m.tasks[k], ch = X.chance[k] ? X.chance[k].value : null; if (v != null) items.push({ k: k, v: v, ch: ch, d: ch == null ? null : v - ch }); }); });
     items.sort(function (a, b) { if (a.d == null) return 1; if (b.d == null) return -1; return b.d - a.d; });
@@ -224,7 +224,7 @@
     var host = $("x5"), Q = X.quiz, n = Q.length, L = C.lang();
     if (S.q >= n) {
       var h = '<h3 class="lead strong">' + C.esc(t("qEnd", { k: S.score, n: n })) + '</h3><p>' + C.esc(t("qModels")) + '</p><ul class="g-list">';
-      Q.forEach(function (q) { [D.bySlug["claude-opus-4"], D.bySlug["Qwen3-14B"], D.bySlug["RandomBaselineModel"]].forEach(function (m) { h += "<li>" + C.esc(t("testScore", { t: tname(q.task), m: ml(m), v: C.pct(m.tasks[q.task]) })) + "</li>"; }); });
+      Q.forEach(function (q) { [D.bySlug[D.best], D.bySlug["Qwen3-14B"], D.bySlug["RandomBaselineModel"]].forEach(function (m) { h += "<li>" + C.esc(t("testScore", { t: tname(q.task), m: ml(m), v: C.pct(m.tasks[q.task]) })) + "</li>"; }); });
       host.innerHTML = h + '</ul><p><button class="btn" type="button" id="q-restart">' + C.esc(t("restart")) + "</button></p>";
       $("q-restart").addEventListener("click", function () { S.q = 0; S.score = 0; S.checked = false; quiz(); var f = host.querySelector("input"); if (f) f.focus(); });
       return;
@@ -373,7 +373,7 @@
   function renderAll() { dumbbell(); gauge(); hard(); heat(); scatter(); access(); quiz(); progress(); }
   function load() {
     stateAll("loading");
-    Promise.all([C.load(), C.json("data/extra.json")]).then(function (r) { D = r[0]; X = r[1]; if (C.forced === "empty") stateAll("empty"); else renderAll(); }).catch(function (e) { console.error(e); stateAll("error"); });
+    Promise.all([C.load(), C.json("data/extra.json")]).then(function (r) { D = r[0]; X = r[1]; DEF[0] = D.best; if (C.forced === "empty") stateAll("empty"); else renderAll(); }).catch(function (e) { console.error(e); stateAll("error"); });
   }
   document.addEventListener("langchange", function () { if (D) renderAll(); else if (C.forced === "error") stateAll("error"); else stateAll("loading"); });
   var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { if (D) { dumbbell(); hard(); scatter(); access(); progress(); } }, 160); });

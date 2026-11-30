@@ -15,11 +15,13 @@ CATS = json.loads((ROOT / "data/categories.json").read_text())["categories"]
 CREDITS = json.loads((ROOT / "assets/credits.json").read_text())
 MODELS = DATA["models"]
 BY_ID = {m["id"]: m for m in MODELS}
+# Best model in force: the lowest rank (rank 1), so fallbacks follow the data.
+BEST_ID = min((m for m in MODELS if m["id"] != "RandomBaselineModel"), key=lambda m: m["rank"])["id"]
 SNAP = DATA["snapshot"]
 ART = json.loads((ROOT / "data/article.json").read_text())
 
 DEFAULTS = [
-    "claude-opus-4-20250514",
+    BEST_ID,
     "gpt-4o-2024-08-06",
     "unsloth/Qwen3-14B-unsloth-bnb-4bit",
     "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
@@ -541,7 +543,7 @@ def index():
 
 # ---------- step 1: model sheet ----------
 def model():
-    m0 = BY_ID["claude-opus-4-20250514"]
+    m0 = BY_ID[BEST_ID]
     rows = "".join(
         f'<tr><th scope="row" class="l">{bi(c["label"]["en"], c["label"]["fr"])}</th><td>{n1b(m0["categories"][c["key"]]["score"])}</td></tr>'
         for c in CATS
@@ -896,7 +898,7 @@ def choose():
 
 def _tease():
     qk = EXTRA["quebec_tasks"]
-    m = BY_ID["claude-opus-4-20250514"]
+    m = BY_ID[BEST_ID]
     qv = [m["tasks"][k] for k in qk if m["tasks"].get(k) is not None]
     ov = [v for k, v in m["tasks"].items() if k not in qk and v is not None]
     qa, oa = sum(qv) / len(qv) * 100, sum(ov) / len(ov) * 100
@@ -922,7 +924,7 @@ TEASE_Q, TEASE_C = _tease()
 # ---------- poster (plain-language.html) ----------
 def plain():
     ids = [
-        "claude-opus-4-20250514",
+        BEST_ID,
         "gpt-4o-2024-08-06",
         "unsloth/Qwen3-14B-unsloth-bnb-4bit",
         "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",

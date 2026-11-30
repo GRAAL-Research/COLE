@@ -331,6 +331,7 @@
   function load() {
     showLoading();
     C.load().then(function (d) {
+      DEFAULT_PAIR[0] = QUICK[0] = d.best;
       D = d; setBusy(false);
       $("plate-state").hidden = true; $("plate-state").className = ""; $("plate-svg-host").hidden = false;
       var h = C.readHash();
