@@ -82,10 +82,10 @@
   }
   function load() {
     state("loading");
-    if (C.forced === "empty") { C.load().then(function (d) { D = d; cur = D.bySlug["claude-opus-4"]; fill(); $("m-pick").value = ""; host.setAttribute("aria-busy", "false"); host.innerHTML = '<div class="state"><h3 class="lead strong">' + C.esc(t("emptyTitle")) + "</h3><p>" + C.esc(t("emptyBody")) + "</p></div>"; }).catch(function () { state("error"); }); return; }
+    if (C.forced === "empty") { C.load().then(function (d) { D = d; cur = D.bySlug[D.best]; fill(); $("m-pick").value = ""; host.setAttribute("aria-busy", "false"); host.innerHTML = '<div class="state"><h3 class="lead strong">' + C.esc(t("emptyTitle")) + "</h3><p>" + C.esc(t("emptyBody")) + "</p></div>"; }).catch(function () { state("error"); }); return; }
     C.json("data/extra.json").then(function (x) { X = x; }, function () { X = null; }).then(function () { return C.load(); }).then(function (d) {
       D = d; var p = new URLSearchParams(location.search).get("model"), bad = p && !D.bySlug[p];
-      cur = D.bySlug[p] || D.bySlug["claude-opus-4"]; fill();
+      cur = D.bySlug[p] || D.bySlug[D.best]; fill();
       if (window.coleCarry) window.coleCarry(cur.name);
       render();
       if (bad) { var n = document.createElement("p"); n.className = "state-note strong"; n.setAttribute("role", "status"); n.textContent = t("unknown", { m: p }); host.prepend(n); }

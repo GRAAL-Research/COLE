@@ -40,6 +40,7 @@ window.COLE = (function () {
         D.byId[m.id] = m; D.bySlug[m.name] = m;
         m.partial = D.cats.some(function (c) { return m.categories[c.key].n < m.categories[c.key].of; });
       });
+      D.best = D.models.filter(function (m) { return m.id !== "RandomBaselineModel"; }).reduce(function (a, b) { return b.rank < a.rank ? b : a; }).name;
       return D;
     });
   }
