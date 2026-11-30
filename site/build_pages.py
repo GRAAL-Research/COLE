@@ -16,7 +16,9 @@ CREDITS = json.loads((ROOT / "assets/credits.json").read_text())
 MODELS = DATA["models"]
 BY_ID = {m["id"]: m for m in MODELS}
 # Best model in force: the lowest rank (rank 1), so fallbacks follow the data.
-BEST_ID = min((m for m in MODELS if m["id"] != "RandomBaselineModel"), key=lambda m: m["rank"])["id"]
+BEST_ID = min(
+    (m for m in MODELS if m["id"] != "RandomBaselineModel"), key=lambda m: m["rank"]
+)["id"]
 SNAP = DATA["snapshot"]
 ART = json.loads((ROOT / "data/article.json").read_text())
 
