@@ -67,7 +67,6 @@
       });
     });
     $("m-live").textContent = t("showing", { m: C.mlabel(m) });
-    if (window.coleCarry) window.coleCarry(m.name);
   }
   function fill() {
     var sel = $("m-pick");
@@ -86,7 +85,7 @@
     C.json("data/extra.json").then(function (x) { X = x; }, function () { X = null; }).then(function () { return C.load(); }).then(function (d) {
       D = d; var p = new URLSearchParams(location.search).get("model"), bad = p && !D.bySlug[p];
       cur = D.bySlug[p] || D.bySlug[D.best]; fill();
-      if (window.coleCarry) window.coleCarry(cur.name);
+      if (p && !bad && window.coleCarry) window.coleCarry(cur.name); /* only an explicit choice follows the reader, never the default */
       render();
       if (bad) { var n = document.createElement("p"); n.className = "state-note strong"; n.setAttribute("role", "status"); n.textContent = t("unknown", { m: p }); host.prepend(n); }
     }).catch(function () { state("error"); });

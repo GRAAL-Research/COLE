@@ -85,12 +85,12 @@
   }
   function persist() {
     C.writeHash({ c: S.moreCats ? "all" : "", m: S.sel, v: S.view === "radar" && !S.viewChosen ? "" : S.view, r: S.sel.length > 3 ? S.rpick : [] });
-    if (window.coleCarry && S.sel[0]) window.coleCarry(S.sel[0]);
+    if (S.explicit && window.coleCarry && S.sel[0]) window.coleCarry(S.sel[0]); /* the default pair is not a choice */
   }
   function addModel(slug) {
     if (S.sel.length >= 6) { say(t("full")); return; }
     if (S.sel.indexOf(slug) !== -1) return;
-    S.sel.push(slug);
+    S.explicit = true; S.sel.push(slug);
     if (S.sel.length > 3 && S.view === "radar" && !S.viewChosen) S.view = "cats";
     if (S.rpick.length < 3) S.rpick.push(slug);
     say("", false); say(t("added", { m: ml(M(slug)), n: S.sel.length }), true);
@@ -98,7 +98,7 @@
   }
   function removeModel(slug) {
     if (S.sel.length <= 2) { say(t("minNote")); return; }
-    S.sel = S.sel.filter(function (s) { return s !== slug; });
+    S.explicit = true; S.sel = S.sel.filter(function (s) { return s !== slug; });
     S.rpick = S.rpick.filter(function (s) { return s !== slug; });
     sanitize();
     say("", false); say(t("removed", { m: ml(M(slug)), n: S.sel.length }), true);
@@ -327,7 +327,7 @@
   /* ---- wiring ---- */
   $("btn-add").addEventListener("click", addFromInput);
   $("more-cats").addEventListener("click", function () { S.moreCats = !S.moreCats; renderAll(false); $("more-cats").focus(); });
-  $("btn-reset").addEventListener("click", function () { S.sel = DEFAULT_PAIR.slice(); S.moreCats = false; S.rpick = []; S.view = "radar"; S.viewChosen = false; say(""); renderAll(true); });
+  $("btn-reset").addEventListener("click", function () { S.explicit = false; S.sel = DEFAULT_PAIR.slice(); S.moreCats = false; S.rpick = []; S.view = "radar"; S.viewChosen = false; say(""); renderAll(true); });
   function load() {
     showLoading();
     C.load().then(function (d) {
@@ -336,6 +336,7 @@
       $("plate-state").hidden = true; $("plate-state").className = ""; $("plate-svg-host").hidden = false;
       var h = C.readHash();
       var mp = new URLSearchParams(location.search).get("model");
+      S.explicit = !!(h.m.length || (mp && D.bySlug[mp]));
       S.sel = h.m.length ? h.m : (mp && D.bySlug[mp] ? [mp].concat(DEFAULT_PAIR.filter(function (x) { return x !== mp; }).slice(0, 1)) : DEFAULT_PAIR.slice());
       S.view = ["radar", "cats", "table"].indexOf(h.v) !== -1 ? h.v : "radar"; S.viewChosen = !!h.v;
       S.rpick = h.r; S.moreCats = h.c === "all";
