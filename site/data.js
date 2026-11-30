@@ -43,6 +43,9 @@ window.COLE = (function () {
       return D;
     });
   }
+  var collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+  function byLabel(a, b) { return collator.compare(mlabel(a), mlabel(b)); }
+  function sortedModels(list) { return list.slice().sort(byLabel); }
   function mlabel(m) { return m.id === "RandomBaselineModel" ? (lang() === "fr" ? "Tirage au hasard" : "Random guessing") : m.label; }
   function short(m) {
     if (m.id === "RandomBaselineModel") return lang() === "fr" ? "Hasard" : "Random";
@@ -97,5 +100,5 @@ window.COLE = (function () {
   function writeHash(o) { history.replaceState(null, "", location.pathname + location.search + hashFor(o)); }
   function setBusy(host, on) { host.setAttribute("aria-busy", String(on)); }
   return { nbsp: nbsp, loc2: loc2, STY: STY, lang: lang, loc: loc, fmt: fmt, pct: pct, pts: pts, esc: esc, norm: norm, makeT: makeT, json: json, load: load, get D() { return D; }, forced: forced,
-    mlabel: mlabel, short: short, mtype: mtype, msize: msize, bucket: bucket, shape: shape, swatch: swatch, readHash: readHash, hashFor: hashFor, writeHash: writeHash, setBusy: setBusy };
+    mlabel: mlabel, byLabel: byLabel, sortedModels: sortedModels, collator: collator, short: short, mtype: mtype, msize: msize, bucket: bucket, shape: shape, swatch: swatch, readHash: readHash, hashFor: hashFor, writeHash: writeHash, setBusy: setBusy };
 })();

@@ -185,11 +185,12 @@ def label(name: str) -> str:
             "GPT-" + parts[1] + ("" if len(parts) == 2 else " " + " ".join(parts[2:]))
         )
     if parts[0] == "claude":
-        return " ".join(p.capitalize() if not p[0].isdigit() else p for p in parts)
+        words = [p.capitalize() for p in parts if not p[0].isdigit()]
+        return " ".join(words + [".".join(p for p in parts if p[0].isdigit())])
     text = " ".join(parts)
     if re.match(r"^o\d", text):
         return text
-    text = text.replace("deepseek", "DeepSeek")
+    text = text.replace("deepseek", "DeepSeek").replace("glm", "GLM")
     return text[0].upper() + text[1:]
 
 
@@ -312,7 +313,14 @@ def build_all(
         build_model(entry, categories, sizes, size_from_details, api_names)
         for entry in snapshot
     ]
+    labels = [m["label"] for m in models]
+    for m in models:
+        # A 4-bit community quantization shares its label with the original (gpt-oss 20b).
+        if labels.count(m["label"]) > 1 and m["quantized_4bit"]:
+            m["label"] += " (4-bit)"
+            m["name"] += "-4bit"
     assert len({m["label"] for m in models}) == len(models), "label collision"
+    assert len({m["name"] for m in models}) == len(models), "name collision"
     return rank_models(models)
 
 

@@ -124,7 +124,7 @@
     var sel = $("s-add"), rest = D.models.filter(function (m) { return S.sel.indexOf(m.name) === -1; });
     var first = QUICK.map(M).filter(function (m) { return m && S.sel.indexOf(m.name) === -1; });
     var opt = function (m) { return '<option value="' + C.esc(m.name) + '">' + C.esc(ml(m)) + "</option>"; };
-    sel.innerHTML = '<option value="">' + C.esc(t("addPh")) + "</option>" + (first.length ? '<optgroup label="' + C.esc(t("suggested")) + '">' + first.map(opt).join("") + "</optgroup>" : "") + '<optgroup label="' + C.esc(t("allModels")) + '">' + rest.filter(function (m) { return first.indexOf(m) === -1; }).map(opt).join("") + "</optgroup>";
+    sel.innerHTML = '<option value="">' + C.esc(t("addPh")) + "</option>" + (first.length ? '<optgroup label="' + C.esc(t("suggested")) + '">' + first.map(opt).join("") + "</optgroup>" : "") + '<optgroup label="' + C.esc(t("allModels")) + '">' + C.sortedModels(rest.filter(function (m) { return first.indexOf(m) === -1; })).map(opt).join("") + "</optgroup>";
   }
   function addFromInput() {
     var sel = $("s-add"); if (!sel.value) { say(t("pickFirst"), false); return; }

@@ -71,7 +71,7 @@
   }
   function fill() {
     var sel = $("m-pick");
-    sel.innerHTML = D.models.slice().sort(function (a, b) { return a.rank - b.rank; }).map(function (m) { return '<option value="' + C.esc(m.name) + '">' + C.esc(C.mlabel(m)) + "</option>"; }).join("");
+    sel.innerHTML = C.sortedModels(D.models).map(function (m) { return '<option value="' + C.esc(m.name) + '">' + C.esc(C.mlabel(m)) + "</option>"; }).join("");
     sel.innerHTML = '<option value="" hidden></option>' + sel.innerHTML; sel.value = cur.name; sel.disabled = false;
   }
   function set(slug, push) {

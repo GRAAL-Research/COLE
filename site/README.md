@@ -47,7 +47,7 @@ Pipeline, all from files of this repository:
 1. `cole/backend/results/leaderboard.json` is reshaped into `data/leaderboard-snapshot.json`
    (the live API format; emails are never copied). The published snapshot was taken from the
    live API; for its first 96 models the scores are identical to the repo file. The site now
-   publishes every entry of the repo file (101 models, five Cohere entries included).
+   publishes every entry of the repo file (109 models: the five Cohere entries and eight paper-table API models, imported from `predictions/results/full_results_table.csv`, included).
 2. `build_models.py` computes `data/models.json`: task scores, category means (mean of the
    tasks a model has, never zero-filled), overall score, rank, family, size.
 3. `build_extra.py` computes `data/extra.json`: chance references from the random baseline.
