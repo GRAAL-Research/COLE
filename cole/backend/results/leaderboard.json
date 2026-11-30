@@ -14681,5 +14681,516 @@
         }
       }
     ]
+  },
+  {
+    "model_name": "IAG-North-Mini-Code",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 94.075
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.74468085106383
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 30.75,
+          "f1": 68.06942269632576
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 94.3820224719101
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 42.98507462686567
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 63.33333333333333
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 59.90190067443286
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 72.64124070264283
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 62.7
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 75.32467532467533
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 77.14999999999999
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 26.041666666666668,
+          "f1": 58.09683894145157
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 74.85822306238185
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 68.48661542539094
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 63.91107273904597
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 71.9298245614035
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 86.14823815309842
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 83.125
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 78.6384019567876
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 48.61111111111111
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 81.70426065162907
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 65.46184738955823
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 71.09780439121757
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 25.24831784684396
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "IAG-Ornith-1.5-122B",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 96.465
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 97.29206963249516
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 14.5,
+          "f1": 54.561691106874356
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 93.82022471910112
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 61.19402985074627
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 80.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 73.00224810954424
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 74.18895394840956
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 75.6
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 96.1038961038961
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 81.2
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 9.375,
+          "f1": 45.083483234106694
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 89.79206049149339
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 84.08428306387489
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 85.75437081804446
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 90.64327485380117
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 96.37505062778453
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 85.75
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 71.64696290256828
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 52.77777777777778
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 88.57858933046903
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 89.19009370816599
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 77.34530938123753
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 21.545367104841297,
+          "na_count": 200
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "IAG-Qwen3.8-Flash-Next",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 96.8
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 94.97098646034816
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 35.75,
+          "f1": 70.80417745725262
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.06741573033707
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 55.52238805970149
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 73.33333333333333
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 59.98365011240547
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.27298623199873
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 63.24999999999999
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 79.85
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 27.34375,
+          "f1": 61.68849912477152
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 90.73724007561437
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 85.2504638218924
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 89.81221670623786
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 91.81286549707602
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 97.81287970838396
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 86.875
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 80.75825519771708
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 41.66666666666667
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 93.734335839599
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 92.40294511378849
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 64.59081836327346
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 35.78981095802627
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "ibm-granite/granite-4.1-30b",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 47.795
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 48.06576402321083
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 4.75,
+          "f1": 47.12491129407711
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 16.853932584269664
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 9.55223880597015
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 30.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 30.799100756182302
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 32.94192119006172
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 31.5
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 37.66233766233766
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 34.75
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 3.3854166666666665,
+          "f1": 39.99417211979372
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 46.880907372400756
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 70.64670023853698
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 17.37535074465789
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 7.602339181286549
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 7.411907654921021
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 3.6249999999999996
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 4.300856094578068
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 18.055555555555554
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 39.7422126745435
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 48.092369477911646
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 32.4750499001996
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 28.952442159383036,
+          "na_count": 900
+        }
+      }
+    ],
+    "model_url": "https://huggingface.co/ibm-granite/granite-4.1-30b"
   }
 ]
