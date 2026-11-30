@@ -163,6 +163,9 @@ private_llm = {
         "claude-opus-5-5",
         "claude-sonnet-5-5",
         "claude-haiku-5-5",
+        "claude-fable-5",
+        "claude-fable-5-1",
+        "claude-fable-5-2",
     ],
     # Passerelle d'inférence LiteLLM de l'Université Laval (OpenAI-compatible,
     # accessible depuis le réseau UL / VPN). URL et clé: UL_GATEWAY_URL, UL_GATEWAY_KEY.
