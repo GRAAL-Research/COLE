@@ -10,9 +10,17 @@ class AnthropicWrapper(OpenAIAPILMWrapper):
         super().__init__(model_name=model_name, extra_params=extra_params)
         self.client = Anthropic(api_key=api_key)
 
-        # Claude Opus/Sonnet 5.x reject a forced tool_choice ("tool" or "any");
-        # "auto" still calls the classification tool.
-        if any(tag in model_name for tag in ("claude-opus-5", "claude-sonnet-5")):
+        # Claude Opus/Sonnet 5.x and Fable 5.1/5.2 reject a forced tool_choice
+        # ("tool" or "any"); "auto" still calls the classification tool.
+        if any(
+            tag in model_name
+            for tag in (
+                "claude-opus-5",
+                "claude-sonnet-5",
+                "claude-fable-5-1",
+                "claude-fable-5-2",
+            )
+        ):
             self.tool_choices = {"type": "auto"}
         else:
             self.tool_choices = {"type": "tool", "name": "classification"}
