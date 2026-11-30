@@ -16171,5 +16171,517 @@
         }
       }
     ]
+  },
+  {
+    "model_name": "IAG-GLM-5.3-Flash",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.235
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 97.00193423597679
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 12.25,
+          "f1": 54.479725546266444
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.62921348314607
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 66.86567164179105
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 93.33333333333333
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 75.72041692213367
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.62272511473334
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 78.0
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 79.95
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 7.8125,
+          "f1": 44.22145708859191
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 90.35916824196597
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 85.93957063344818
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 90.58925102525362
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 92.98245614035088
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 98.48116646415554
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 85.0
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 73.9094985731757
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 56.94444444444444
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 94.77264590046545
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 92.33601070950469
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 79.52095808383234
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 10.256410256410255,
+          "na_count": 100
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "claude-fable-5",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.355
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 96.61508704061895
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 80.5,
+          "f1": 94.00656111589284
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.06741573033707
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 58.2089552238806
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 60.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 76.66053545881873
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 77.7480614021206
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 80.45
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 83.95
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 59.114583333333336,
+          "f1": 82.51445845367333
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 89.60302457466919
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 85.75404187649086
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 97.47463846319879
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 97.6608187134503
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 99.37221547185095
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 86.5
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 66.73461068079902
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 51.388888888888886
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 94.45041174364482
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 91.76706827309236
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 84.55089820359282
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 42.756410256410255,
+          "na_count": 100
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "claude-fable-5-1",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.53500000000001
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.64796905222437
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 69.5,
+          "f1": 88.02861592084942
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.06741573033707
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 77.91044776119404
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 86.66666666666667
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 84.2223584712855
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 78.06931476499446
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 87.1
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 84.8
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 48.697916666666664,
+          "f1": 75.36836152526713
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 90.35916824196597
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 87.26477604028624
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 97.77681847614936
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 97.6608187134503
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 99.45321992709599
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 87.25
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 72.40114145943743
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 47.22222222222222
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 97.13569638381668
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 95.74966532797859
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 87.40518962075848
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 40.22435897435898,
+          "na_count": 100
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "claude-fable-5-2",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.935
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 96.80851063829788
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 85.75,
+          "f1": 95.28406735827703
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 96.62921348314607
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 82.68656716417911
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 83.33333333333334
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 87.57408542816269
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 79.1644247507517
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 90.64999999999999
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 89.85
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 62.239583333333336,
+          "f1": 84.15686129711126
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 90.73724007561437
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 90.24648820567188
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 99.71940427368875
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 99.41520467836257
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 99.83799108950993
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 87.375
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 77.00774561761109
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 61.111111111111114
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 98.67525957751522
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 97.48995983935743
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 90.37924151696608
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 43.65384615384615,
+          "na_count": 100
+        }
+      }
+    ]
   }
 ]
