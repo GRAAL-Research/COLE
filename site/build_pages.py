@@ -883,7 +883,7 @@ def choose():
 <div class="wrap axis">
 <div class="zone-note" data-reveal><div class="pic pic-wide">{img("champlain-map-1612.jpg", "Detail of Champlain’s 1612 map of New France.", "Détail de la carte de la Nouvelle-France de Champlain, 1612.", 'style="object-position:0% 50%"')}</div></div>
 <div class="axis-main stack-lg"><h2 id="notes-title" class="head" data-reveal>{bi("Worth knowing", "À savoir")}</h2>
-<details class="how"><summary>{bi("Read the notes", "Lire les notes")}</summary><div class="stack">{nh}</div></details></div>
+<div class="stack">{nh}</div></div>
 </div>
 </section>
 </main>
