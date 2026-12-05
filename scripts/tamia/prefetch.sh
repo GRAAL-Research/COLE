@@ -4,7 +4,7 @@
 set -eu
 export HF_HOME=/project/aip-richy/davebul/cole/hf
 mkdir -p "$HF_HOME"
-source /project/aip-richy/davebul/cole/venv/bin/activate
+source "${COLE_VENV:-$SCRATCH/cole/venv}/bin/activate"
 python - "$@" <<'PY'
 import sys
 from huggingface_hub import snapshot_download
