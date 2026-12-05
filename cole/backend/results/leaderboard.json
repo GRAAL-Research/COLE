@@ -16683,5 +16683,133 @@
         }
       }
     ]
+  },
+  {
+    "model_name": "allenai/DR-Tulu2-4B",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 61.019999999999996
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 50.19342359767892
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 1.0,
+          "f1": 22.65995639907113
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 58.98876404494382
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 16.119402985074625
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 36.666666666666664
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 25.648886163907626
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 41.266023104921665
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 21.25
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 48.05194805194805
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 43.8
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 2.34375,
+          "f1": 21.30857745571633
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 48.01512287334593
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 49.496421945401536
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 6.302611698683358
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 2.3391812865497075
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 3.928716079384366
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 37.75
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 23.99103139013453
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 23.61111111111111
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 50.05370569280344
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 50.97054886211513
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 30.099800399201598
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.768984299903877
+        }
+      }
+    ],
+    "model_url": "https://huggingface.co/allenai/DR-Tulu2-4B"
   }
 ]
