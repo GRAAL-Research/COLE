@@ -3,6 +3,7 @@
 #SBATCH --partition=gpubase_bynode_b3
 #SBATCH --nodes=1
 #SBATCH --gpus-per-node=4
+#SBATCH --mem=0
 #SBATCH --time=24:00:00
 #SBATCH --job-name=cole-spec
 #SBATCH --output=%x-%j.out
@@ -10,7 +11,7 @@
 # Un modèle par GPU, en parallèle ; tâches = ex. "mms" ou la liste des 23 autres.
 set -u
 TASKS=$1; shift
-export HF_HOME=/project/aip-richy/davebul/cole/hf HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1
+export HF_HOME=/project/aip-richy/davebul/cole/hf HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_EVALUATE_OFFLINE=1
 export WANDB_MODE=offline TOKENIZERS_PARALLELISM=false
 source "${COLE_VENV:-$SCRATCH/cole/venv}/bin/activate"
 cd /project/aip-richy/davebul/cole/COLE

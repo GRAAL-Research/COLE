@@ -82,7 +82,7 @@ llms = {
     ],
     # Recent releases and domain-specialised models (medical, finance, law, insurance).
     "specialized": [
-        "Qwen/Qwen4-35B-A3B-FP8",
+        "Qwen/Qwen4-35B-A3B",
         "openeurollm/prelude-base",
         "BioMistral/BioMistral-7B",
         "SUFE-AIFLM-Lab/Fin-R1",

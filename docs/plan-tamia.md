@@ -54,7 +54,7 @@ Ordre de passage (priorité : spécialisés demandés, puis familles généralis
 
 | Lot | GPU 0 | GPU 1 | GPU 2 | GPU 3 |
 |---|---|---|---|---|
-| 1 | Qwen4-35B-A3B-FP8 | prelude-base | BioMistral-7B | Fin-R1 |
+| 1 | Qwen4-35B-A3B | prelude-base | BioMistral-7B | Fin-R1 |
 | 2 | FinanceGemma-E4B | Saul-7B-Instruct-v1 | Romulus-cpt-Llama-3.1-8B-v0.1-Instruct | Open-Insurance-LLM-Llama3-8B |
 | 3 | Reinsure-8B | medgemma-2-26B-A4B-it | medgemma-2-E4B-it | medgemma-27b-text-it |
 | 4 | Fin-o1-8B | Inkling-2-Mini | Olala-v1.0-mini-7A1B | Olala-v1.0-mini-7A1B-base |
