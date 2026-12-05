@@ -148,6 +148,7 @@ llms = {
         "speakleash/Bielik-11B-v3.1-Instruct",
         "swiss-ai/Apertus-v1.5-8B-base",
         "BSC-LT/salamandra-7b-fc-2610-evo",
+        "allenai/DR-Tulu2-4B",
     ],
     "recent_specialized": [
         "microsoft/Sentiment-Analysis-7B",
