@@ -45,3 +45,34 @@ Chaque modèle sur 2 jobs (A : `mms`, B : le reste), donc 8 à 10 jobs de nœud 
 ## Estimation de durée (non mesurée sur H100)
 
 Sur RTX 6000 Ada partagée, 1,9 exemple par seconde par modèle, soit 15 à 20 h par modèle. Les H100 devraient aller 2 à 3 fois plus vite : 6 à 10 h par modèle, donc 2 jobs de 24 h au plus par nœud. À mesurer sur le test.
+
+## Mise à jour du 5 décembre 2026 : liste complète des 90 derniers jours
+
+`all_llms.py` contient maintenant `recent_general` (47 modèles) et `recent_specialized` (19 modèles), en plus de `specialized` (13). Total : 79 modèles à passer sur TamIA, par lots de 4 (un par GPU), soit 20 nœuds. Exclus : variantes de traduction, d'agent et monolingues ja/ar/ru/wo.
+
+Ordre de passage (priorité : spécialisés demandés, puis familles généralistes, puis spécialisés récents). Ce regroupement remplace celui du tableau initial (qui reste valable pour les affectations GPU des lots spécialisés si on préfère les séparer par domaine).
+
+| Lot | GPU 0 | GPU 1 | GPU 2 | GPU 3 |
+|---|---|---|---|---|
+| 1 | Qwen4-35B-A3B-FP8 | prelude-base | BioMistral-7B | Fin-R1 |
+| 2 | FinanceGemma-E4B | Saul-7B-Instruct-v1 | Romulus-cpt-Llama-3.1-8B-v0.1-Instruct | Open-Insurance-LLM-Llama3-8B |
+| 3 | Reinsure-8B | medgemma-2-26B-A4B-it | medgemma-2-E4B-it | medgemma-27b-text-it |
+| 4 | Fin-o1-8B | Inkling-2-Mini | Olala-v1.0-mini-7A1B | Olala-v1.0-mini-7A1B-base |
+| 5 | Olala-v1.0-mini-7A1B-SFT | Luciole-23B-Thinking-1.1 | Luciole-8B-KD-Math-Thinking-1.1 | Luciole-8B-KD-Math-Base |
+| 6 | Bielik-One-11B-v3.1-r1 | Bielik-One-4B-r1 | Aion-1.0-Instruct-2.3B | NVIDIA-Nemotron-3.5-Bolt-E4B-BF16 |
+| 7 | NVIDIA-Nemotron-3.5-Bolt-E2B-BF16 | Nemotron-Labs-Sigma-8B | Nemotron-Labs-Sigma-8B-instruct | Nemotron-Labs-Sigma-3B |
+| 8 | Nemotron-Labs-Sigma-3B-instruct | NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16 | Raon-1-mini | Raon-1-nano |
+| 9 | MiniCPM5-15B-A2.5B | MiniCPM5-2B | olmicro-2.7b-base | olmicro-1.4b-base |
+| 10 | olmicro-810m-base | olmicro-450m-base | olmicro-275m-base | LFM3-1.7B |
+| 11 | LFM3-1.7B-Base | LFM2.5-24B-A2B | LFM2.5-24B-A2B-Base | Nanbeige4.3-33B |
+| 12 | Nanbeige4.3-33B-Base | granite-switch-4.1-8b | granite-4.1-8b-llmon-preview | granite-4.1-3b-llmon-preview |
+| 13 | Xing4.0-29B-A4B | Nex-N2.5-mini | MemT-1.0-Nano | Hy-Memory-30B-A3B |
+| 14 | Nemotron-SEA-LION-v4.8-30B-A3B | Nemotron-SEA-LION-v5-E4B | Prelude-SFT-Propella-Excellent-v0.2 | prelude-long |
+| 15 | Bielik-11B-v3.2-Instruct | Bielik-11B-v3.1-Instruct | Apertus-v1.5-8B-base | salamandra-7b-fc-2610-evo |
+| 16 | Sentiment-Analysis-7B | cellgemma-e4b | Carbon-X | Carbon-X-Base |
+| 17 | Carbon-X-SFT | Sage-A1.5 | MedErtas-v0.1-31B-LS | MedErtas-v0.1-27B-LS |
+| 18 | AxonMed-32B-Flash | AxonMed-32B-Thinking | AxonMed-7B-Flash | AxonMed-7B-Thinking |
+| 19 | HuatuoGPT-3-9B | Sage-Med-Preview | Inkling2-Mini-MedicalTrialReasoning-v1 | Qwen3-1.7B-WSP-Clinical |
+| 20 | Uraion-Cyber-Preview | Vex-35B-A3B-CyberAgent | Styx-12B-CyberAgent |  |
+
+Contraintes : supprimer les poids de chaque lot après son job (quota 500 Gio), vérifier `sshare` entre les lots, et traiter à part les modèles à architecture personnalisée (Olala, Raon, Aion, Dory, Sigma, Inkling2, LFM3, Granite Switch) : ils peuvent exiger `trust_remote_code` ou un transformers plus récent. Un modèle qui ne charge pas est noté et sauté, sans bloquer le lot.
