@@ -80,6 +80,23 @@ llms = {
         "ibm-granite/granite-4.1-30b",
         "ibm-granite/granite-4.1-8b",
     ],
+    # Recent releases and domain-specialised models (medical, finance, law, insurance).
+    "specialized": [
+        "Qwen/Qwen4-35B-A3B-FP8",
+        "openeurollm/prelude-base",
+        "BioMistral/BioMistral-7B",
+        "SUFE-AIFLM-Lab/Fin-R1",
+        "naazimsnh02/FinanceGemma-E4B",
+        "Equall/Saul-7B-Instruct-v1",
+        "louisbrulenaudet/Romulus-cpt-Llama-3.1-8B-v0.1-Instruct",
+        "Raj-Maharajwala/Open-Insurance-LLM-Llama3-8B",
+        "Reinsured-AI/Reinsure-8B",
+        # Gated on Hugging Face: the license must be accepted first.
+        "google/medgemma-2-26B-A4B-it",
+        "google/medgemma-2-E4B-it",
+        "google/medgemma-27b-text-it",
+        "TheFinAI/Fin-o1-8B",
+    ],
     "all": [],
 }
 for key in llms.keys():
