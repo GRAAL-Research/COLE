@@ -4,6 +4,7 @@
 #SBATCH --nodes=1
 #SBATCH --gpus-per-node=4
 #SBATCH --mem=0
+#SBATCH --cpus-per-task=48
 #SBATCH --time=24:00:00
 #SBATCH --job-name=cole-spec
 #SBATCH --output=%x-%j.out
