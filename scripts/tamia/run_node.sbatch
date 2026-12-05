@@ -9,12 +9,13 @@
 #SBATCH --output=%x-%j.out
 # usage: [COLE_VENV=$SCRATCH/cole/venv-qwen4] sbatch run_node.sbatch "<tâches ou vide>" modèle0 modèle1 modèle2 modèle3
 # Un modèle par GPU, en parallèle ; tâches = ex. "mms" ou la liste des 23 autres.
+# COLE_DIR : copie de travail du dépôt (radar : worktree à la branche de la PR) ; défaut : le clone partagé.
 set -u
 TASKS=$1; shift
 export HF_HOME=/project/aip-richy/davebul/cole/hf HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_EVALUATE_OFFLINE=1
 export WANDB_MODE=offline TOKENIZERS_PARALLELISM=false
 source "${COLE_VENV:-$SCRATCH/cole/venv}/bin/activate"
-cd /project/aip-richy/davebul/cole/COLE
+cd "${COLE_DIR:-/project/aip-richy/davebul/cole/COLE}"
 export PYTHONPATH=$PWD
 GPU=0
 for MODEL in "$@"; do
