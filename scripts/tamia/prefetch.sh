@@ -17,7 +17,11 @@ for config in get_dataset_config_names("graalul/COLE"):  # cache hors ligne de c
 import evaluate
 for metric in ("accuracy", "f1", "pearsonr"):  # mis en cache : les nœuds de calcul n'ont pas Internet
     evaluate.load(metric)
+from huggingface_hub import list_repo_files
 for model in sys.argv[1:]:
-    snapshot_download(model, allow_patterns=["*.json", "*.safetensors", "*.model", "*.txt", "*.jinja", "*.tiktoken"])
+    patterns = ["*.json", "*.safetensors", "*.model", "*.txt", "*.jinja", "*.tiktoken"]
+    if not any(f.endswith(".safetensors") for f in list_repo_files(model)):
+        patterns.append("*.bin")  # certains dépôts (ex. BioMistral) n'ont que des poids .bin
+    snapshot_download(model, allow_patterns=patterns)
     print("ok", model)
 PY
