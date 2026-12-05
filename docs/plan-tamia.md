@@ -50,7 +50,7 @@ Sur RTX 6000 Ada partagée, 1,9 exemple par seconde par modèle, soit 15 à 20 h
 
 `all_llms.py` contient maintenant `recent_general` (47 modèles) et `recent_specialized` (19 modèles), en plus de `specialized` (13). Total : 79 modèles à passer sur TamIA, par lots de 4 (un par GPU), soit 20 nœuds. Exclus : variantes de traduction, d'agent et monolingues ja/ar/ru/wo.
 
-Ordre de passage (priorité : spécialisés demandés, puis familles généralistes, puis spécialisés récents). Les lots 1 à 4 sont ceux du tableau ci-dessus ; le reste suit dans l'ordre.
+Ordre de passage (priorité : spécialisés demandés, puis familles généralistes, puis spécialisés récents). Ce regroupement remplace celui du tableau initial (qui reste valable pour les affectations GPU des lots spécialisés si on préfère les séparer par domaine).
 
 | Lot | GPU 0 | GPU 1 | GPU 2 | GPU 3 |
 |---|---|---|---|---|
