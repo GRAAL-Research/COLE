@@ -286,6 +286,8 @@ private_llm = {
     "mistral": [
         "pixtral-large-latest",
         "mistral-large-latest",
+        "mistral-5-nano",
+        "mistral-5-flash",
     ],
     "cohere": [
         "command-a-03-2025",
