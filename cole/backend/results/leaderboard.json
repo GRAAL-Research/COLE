@@ -16811,5 +16811,263 @@
       }
     ],
     "model_url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+  },
+  {
+    "model_name": "SUFE-AIFLM-Lab/Fin-R1",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 33.605000000000004
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 50.19342359767892
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 0.0,
+          "f1": 21.779189216838958
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 52.80898876404494
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 60.895522388059696
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 40.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 35.377069282648684
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 35.25
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 50.649350649350644
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 35.699999999999996
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 0.2604166666666667,
+          "f1": 17.352347392345866
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 48.01512287334593
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 48.701298701298704
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 7.6840060436002595
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 11.695906432748536
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 5.5893074119076545
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 52.0
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 29.677945373012637
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 26.38888888888889
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 50.66237021124239
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 48.493975903614455
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 33.89221556886228
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 47.67684760246875
+        }
+      }
+    ],
+    "model_url": "https://huggingface.co/SUFE-AIFLM-Lab/Fin-R1"
+  },
+  {
+    "model_name": "openeurollm/prelude-base",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 43.47
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 49.41972920696325
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 0.0,
+          "f1": 13.121380449603153
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 51.68539325842697
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 10.44776119402985
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 33.33333333333333
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 33.047210300429185
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 33.75
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 37.66233766233766
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 46.75
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 0.0,
+          "f1": 7.87678042712956,
+          "na_count": 1
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 46.880907372400756
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 36.82745825602968
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 14.698899201381394
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 18.128654970760234
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 19.603078169299312
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 27.0
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 21.402364451691806
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 19.444444444444446
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 50.6265664160401
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 49.732262382864796
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 32.41516966067864
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0,
+          "na_count": 300
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 36.76214590916284
+        }
+      }
+    ],
+    "model_url": "https://huggingface.co/openeurollm/prelude-base"
   }
 ]
