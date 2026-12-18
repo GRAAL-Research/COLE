@@ -149,6 +149,10 @@ llms = {
         "swiss-ai/Apertus-v1.5-8B-base",
         "BSC-LT/salamandra-7b-fc-2610-evo",
         "allenai/DR-Tulu2-4B",
+        "mistralai/Devstral-Small-2-24B-Instruct-2512",
+        "mistralai/Mistral-Small-4-119B-2603",
+        "mistralai/Mistral-Medium-3.5-128B",
+        "mistralai/Devstral-2-123B-Instruct-2512",
     ],
     "recent_specialized": [
         "microsoft/Sentiment-Analysis-7B",
