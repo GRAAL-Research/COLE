@@ -161,6 +161,34 @@ class OpenAIAPILMWrapper(ABC):
             return tool_input
 
     @staticmethod
+    def _content_to_text(content) -> str:
+        """Texte de la réponse. Les modèles à raisonnement (ex. Mistral 5) renvoient une liste de
+        blocs (réflexion, puis texte) au lieu d'une chaîne : on garde seulement les blocs texte.
+        """
+        if isinstance(content, str):
+            return content.strip()
+        parts = []
+        for block in content or []:
+            if isinstance(block, str):
+                parts.append(block)
+                continue
+            block_type = (
+                block.get("type")
+                if isinstance(block, dict)
+                else getattr(block, "type", None)
+            )
+            if block_type not in (None, "text"):
+                continue  # réflexion (thinking), référence, etc.
+            text = (
+                block.get("text")
+                if isinstance(block, dict)
+                else getattr(block, "text", None)
+            )
+            if isinstance(text, str):
+                parts.append(text)
+        return "".join(parts).strip()
+
+    @staticmethod
     def _extract_openai(generated_completion, extract_label: bool):
         # Sometimes the completion is incomplete, thus we validate that components are there.
         if generated_completion is None or generated_completion.choices is None:
@@ -169,10 +197,10 @@ class OpenAIAPILMWrapper(ABC):
         if message is None:
             return None
         if message.tool_calls is None:
-            if message.content is None:
-                return None
             # No tools call, but potentially a response in the raw message content.
-            content = message.content.strip()
+            content = OpenAIAPILMWrapper._content_to_text(message.content)
+            if not content:  # None, vide, ou uniquement un bloc de réflexion
+                return None
             return content.replace(")", "").strip() if extract_label else content
         prediction = message.tool_calls[0].function.arguments
         try:
