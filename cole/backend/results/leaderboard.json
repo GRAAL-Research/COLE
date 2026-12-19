@@ -17324,5 +17324,261 @@
         }
       }
     ]
+  },
+  {
+    "model_name": "mistralai/Devstral-Small-2-24B-Instruct-2512",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 45.785
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 37.524177949709866
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 0.0,
+          "f1": 15.250847046888923
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 28.651685393258425
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 14.626865671641792
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 40.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 32.985898221949725
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 32.22187054913752
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 32.25
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 24.675324675324674
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 45.300000000000004
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 0.0,
+          "f1": 13.056049725871775
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 27.599243856332706
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 45.414789292340316
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 11.52600906540039
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 11.695906432748536
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 11.482381530984204
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 16.375
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 29.5556461475744
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 13.88888888888889
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 52.41675617615468
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 51.50602409638554
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 30.259481037924154
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      }
+    ],
+    "model_url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512"
+  },
+  {
+    "model_name": "mistralai/Mistral-Small-4-119B-2603",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 63.685
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 55.41586073500967
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 0.0,
+          "f1": 34.00159686859073
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 56.17977528089888
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 36.71641791044776
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 43.333333333333336
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 35.31575720416922
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 37.115049849659755
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 35.35
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 42.857142857142854
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 48.65
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 0.0,
+          "f1": 30.76458769864503
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 38.18525519848771
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 58.32228995494302
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 14.677314914742068
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 18.128654970760234
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 26.265694613203728
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 35.125
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 40.11414594374236
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 30.555555555555557
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 51.84389545291801
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 49.9665327978581
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 34.471057884231534
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 0.0
+        }
+      }
+    ],
+    "model_url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"
   }
 ]
