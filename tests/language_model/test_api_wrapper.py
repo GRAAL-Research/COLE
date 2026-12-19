@@ -160,3 +160,36 @@ class ExtraParamsScopingTest(unittest.TestCase):
             task_type=TaskType.GENERATIVE, task_name="fquad", dataset=None
         )
         self.assertEqual(["NA"], remote.predict(dataset, task))
+
+
+class TestReasoningContentBlocks(unittest.TestCase):
+    """Les modèles à raisonnement (Mistral 5) renvoient une liste de blocs, pas une chaîne."""
+
+    def test_thinking_block_is_dropped(self):
+        content = [
+            SimpleNamespace(
+                type="thinking", thinking=[SimpleNamespace(text="je réfléchis")]
+            ),
+            SimpleNamespace(type="text", text="Paris"),
+        ]
+        out = OpenAIAPILMWrapper._extract_openai(make_completion(content), False)
+        self.assertEqual(out, "Paris")
+
+    def test_dict_blocks_and_multiple_text_blocks(self):
+        content = [
+            {"type": "thinking", "thinking": "..."},
+            {"type": "text", "text": "Le "},
+            {"type": "text", "text": "chat"},
+        ]
+        out = OpenAIAPILMWrapper._extract_openai(make_completion(content), False)
+        self.assertEqual(out, "Le chat")
+
+    def test_only_thinking_gives_none(self):
+        content = [SimpleNamespace(type="thinking", thinking="...")]
+        self.assertIsNone(
+            OpenAIAPILMWrapper._extract_openai(make_completion(content), False)
+        )
+
+    def test_plain_string_unchanged(self):
+        out = OpenAIAPILMWrapper._extract_openai(make_completion("  Paris) "), True)
+        self.assertEqual(out, "Paris")
