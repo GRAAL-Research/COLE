@@ -17069,5 +17069,260 @@
       }
     ],
     "model_url": "https://huggingface.co/openeurollm/prelude-base"
+  },
+  {
+    "model_name": "mistral-5-flash",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 97.11999999999999
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 96.5183752417795
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 93.82022471910112
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 64.4776119402985
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 86.66666666666667
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 71.06069895769467
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 75.73191960753284
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 72.35000000000001
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 98.7012987012987
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 79.35
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 90.73724007561437
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 84.3625761993109
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 90.93459961148284
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 95.32163742690058
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 98.11664641555285
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 86.375
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 75.25479005299633
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 51.388888888888886
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 94.9874686716792
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 92.3694779116466
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 72.97405189620758
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 11.25,
+          "f1": 50.074173855735495
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 6.25,
+          "f1": 39.99544220236658
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 37.467948717948715,
+          "na_count": 100
+        }
+      }
+    ]
+  },
+  {
+    "model_name": "mistral-5-nano",
+    "tasks": [
+      {
+        "allocine": {
+          "accuracy": 96.43
+        }
+      },
+      {
+        "daccord": {
+          "accuracy": 95.06769825918762
+        }
+      },
+      {
+        "french_boolq": {
+          "accuracy": 92.69662921348315
+        }
+      },
+      {
+        "fracas": {
+          "accuracy": 64.4776119402985
+        }
+      },
+      {
+        "gqnli": {
+          "accuracy": 80.0
+        }
+      },
+      {
+        "lingnli": {
+          "accuracy": 68.83302677294093
+        }
+      },
+      {
+        "mms": {
+          "accuracy": 73.91834150973256
+        }
+      },
+      {
+        "mnli-nineeleven-fr-mt": {
+          "accuracy": 71.65
+        }
+      },
+      {
+        "multiblimp": {
+          "accuracy": 97.40259740259741
+        }
+      },
+      {
+        "paws_x": {
+          "accuracy": 76.55
+        }
+      },
+      {
+        "qfrblimp": {
+          "accuracy": 91.11531190926276
+        }
+      },
+      {
+        "qfrcola": {
+          "accuracy": 81.71216538563478
+        }
+      },
+      {
+        "qfrcore": {
+          "accuracy": 87.50269803582992
+        }
+      },
+      {
+        "qfrcort": {
+          "accuracy": 91.22807017543859
+        }
+      },
+      {
+        "frcoe": {
+          "accuracy": 97.04333738355609
+        }
+      },
+      {
+        "rte3-french": {
+          "accuracy": 85.875
+        }
+      },
+      {
+        "sickfr": {
+          "accuracy": 81.18630248675092
+        }
+      },
+      {
+        "sts22": {
+          "accuracy": 50.0
+        }
+      },
+      {
+        "wino_x_lm": {
+          "accuracy": 88.97243107769424
+        }
+      },
+      {
+        "wino_x_mt": {
+          "accuracy": 85.07362784471219
+        }
+      },
+      {
+        "xnli": {
+          "accuracy": 71.63672654690619
+        }
+      },
+      {
+        "fquad": {
+          "exact_match": 11.75,
+          "f1": 49.586916489198074
+        }
+      },
+      {
+        "piaf": {
+          "exact_match": 8.072916666666666,
+          "f1": 41.389921256470274
+        }
+      },
+      {
+        "wsd": {
+          "exact_match": 34.764498558154436
+        }
+      }
+    ]
   }
 ]
